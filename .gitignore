@@ -10,3 +10,7 @@
 .externalNativeBuild
 .cxx
 *.log
+keystore.properties
+*.jks
+*.keystore
+_backup/
